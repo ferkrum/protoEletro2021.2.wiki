@@ -25,11 +25,20 @@
 ## Histórico de desenvolvimento: 
 
 
-S13: Criação desse documento.
-S14: 
-S15: 
-S16:  
-s17: Entrega do projeto / Apresentação.
+* S13: Criação desse documento.
+referência de tal projeto que usa tal e tal componente, etc. 
+
+
+
+
+
+* S14: 
+* S15: 
+* S16:  
+* S17: Entrega do projeto / Apresentação.
+
+
+
 
 ***
 
