@@ -13,6 +13,8 @@ Clicando nos grupos, abrirá a página wiki com o histórico de pesquisa de cada
 * [[Projeto 3: Nome do projeto]] | [texto do link](https://endereco.do.link.com) | 
 * [[Projeto 4: Nome do projeto]] | [texto do link](https://endereco.do.link.com) | 
 * [[Projeto 5: Nome do projeto]] | [texto do link](https://endereco.do.link.com) | 
+* [[Projeto 6: Nome do projeto]] | [texto do link](https://endereco.do.link.com) | 
+
 
 ## Referências
 Acesse e contribua à nossa lista de [[referências]]!
