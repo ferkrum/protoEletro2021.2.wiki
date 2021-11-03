@@ -1,8 +1,8 @@
 # Nome do projeto
 
-Descrição do projeto
+(O que faz o projeto, quais tecnologias usa, como o usuário controla ele? Qual o comportamento esperado do produto?)
 
-Pojeto no [Itch.io](https://andi-bd.itch.io/fire-jungle-escape),  [Github](https://github.com/AndersonBD7/Fire-Jungle-Escape)
+
 ***
 
 ## Aluno responsável pelo projeto: 
@@ -26,12 +26,10 @@ Pojeto no [Itch.io](https://andi-bd.itch.io/fire-jungle-escape),  [Github](https
 
 
 S13: Criação desse documento.
-
 S14: 
 S15: 
 S16:  
 s17: Entrega do projeto / Apresentação.
-
 
 ***
 
