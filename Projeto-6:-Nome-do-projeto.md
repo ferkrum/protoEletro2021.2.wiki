@@ -7,7 +7,7 @@
 
 ## Aluno responsável pelo projeto: 
 
- Nome do aluno <br>
+ Victor Bitencourt Silveira Chamun <br>
 
 ***
 
