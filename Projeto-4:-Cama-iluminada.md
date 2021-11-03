@@ -1,4 +1,4 @@
-# Nome do projeto
+# Cama iluminada
 
 (O que faz o projeto, quais tecnologias usa, como o usuário controla ele? Qual o comportamento esperado do produto?)
 
@@ -7,8 +7,7 @@
 
 ## Aluno responsável pelo projeto: 
 
- Nome do aluno <br>
-
+      Liv Miyoshi 
 ***
 
 ## Documentos:
