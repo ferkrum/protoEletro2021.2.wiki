@@ -1,13 +1,18 @@
-# Nome do projeto
+# Automatic water
 
 (O que faz o projeto, quais tecnologias usa, como o usuário controla ele? Qual o comportamento esperado do produto?)
+
+O projeto a ser desenvolvido tem como funcionalidade, regar as plantas onde ele for colocado durante um intervalo de tempo. ex: Toda noite ele despeja x quantidade de água no vaso da planta.
+
+O usuário define o intervalo de tempo para a planta ser regada ex:(10h,24h,72h) e instala ela junto ao vaso da planta para que o dispositivo possa fazer a rega. 
+
 
 
 ***
 
 ## Aluno responsável pelo projeto: 
 
- Nome do aluno <br>
+ Luana Kiewel <br>
 
 ***
 
