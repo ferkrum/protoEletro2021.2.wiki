@@ -8,7 +8,6 @@ Clicando nos grupos, abrirá a página wiki com o histórico de pesquisa de cada
 
 ## Projetos
 
-## Lista de Projetos:
 * [[Projeto 1: Nome do projeto]] | [texto do link](https://endereco.do.link.com) | 
 
 
