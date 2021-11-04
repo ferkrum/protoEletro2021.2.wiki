@@ -6,6 +6,8 @@ Clicando nos grupos, abrirá a página wiki com o histórico de pesquisa de cada
 *_Cada aluno é responsável pela sua própria documentação e pelo funcionamento correto dos links para seus documentos e vídeos._ 
 
 
+![texto alternativo](/protoeletroGithub.png "descrição")
+
 ## Projetos
 
 * [[Projeto 1: Alimentador para Ovinos]] | [texto do link](https://endereco.do.link.com) | 
