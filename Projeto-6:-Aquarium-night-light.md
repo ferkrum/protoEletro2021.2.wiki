@@ -8,7 +8,7 @@ A luz noturna para aquários busca entregar um ambiente clamo e tranquilo para o
 
 Quais tecnologias usa? 
 
-Arduino UNO, LDR, Jumpers, resistores, chave táctil push-button, luzes LED.
+Arduino UNO, LDR, Jumpers, resistores, chave táctil push-button, luzes LED...
 
 Como o usuário controla ele? 
 
