@@ -41,7 +41,11 @@ s17: Entrega do projeto / Apresentação.
 
 Referências: 
 
-* [Ref1](https://vimeo.com/330273294)
+* [Ref1] https://www.instructables.com/Arduino-Plant-Watering-System/
 
-* [Ref2](https://vimeo.com/330273294)
+* [Ref2] https://create.arduino.cc/projecthub/GadhaGod/fully-automatic-plant-watering-system-de962d
+
+* [Ref3] https://create.arduino.cc/projecthub/millerman4487/diy-plant-moisture-sensor-474543?ref=tag&ref_id=water&offset=7
+
+* [Ref4] https://create.arduino.cc/projecthub/ioarvanit/plant-watering-alarm-system-with-arduino-1b15cc?ref=tag&ref_id=water&offset=25
 
