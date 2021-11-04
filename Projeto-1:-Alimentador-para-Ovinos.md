@@ -28,6 +28,7 @@ Alexandre Devit <br>
 referência de tal projeto que usa tal e tal componente, etc. 
 
 
+![cocho para alimentação de ovelhas](https://github.com/ferkrum/protoEletro2021.2/blob/main/protoeletroGithub.png)
 
 
 
