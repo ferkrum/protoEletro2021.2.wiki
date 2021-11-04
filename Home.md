@@ -8,12 +8,12 @@ Clicando nos grupos, abrirá a página wiki com o histórico de pesquisa de cada
 
 ## Projetos
 
-* [[Projeto 1: Nome do projeto]] | [texto do link](https://endereco.do.link.com) | 
+* [[Projeto 1: Alimentador para Ovinos]] | [texto do link](https://endereco.do.link.com) | 
 * [[Projeto 2: Nome do projeto]] | [texto do link](https://endereco.do.link.com) | 
 * [[Projeto 3: Lixeira automática]] | [texto do link](https://endereco.do.link.com) | 
-* [[Projeto 4: Nome do projeto]] | [texto do link](https://endereco.do.link.com) | 
-* [[Projeto 5: Nome do projeto]] | [texto do link](https://endereco.do.link.com) | 
-* [[Projeto 6: Nome do projeto]] | [texto do link](https://endereco.do.link.com) | 
+* [[Projeto 4: Cama iluminada]] | [texto do link](https://endereco.do.link.com) | 
+* [[Projeto 5: automatic water]] | [texto do link](https://endereco.do.link.com) | 
+* [[Projeto 6: Aquarium Night Light]] | [texto do link](https://endereco.do.link.com) | 
 
 
 ## Referências
