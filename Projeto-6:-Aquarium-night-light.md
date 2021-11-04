@@ -1,6 +1,15 @@
-# Nome do projeto
+# Aquarium Night Light
 
 (O que faz o projeto, quais tecnologias usa, como o usuário controla ele? Qual o comportamento esperado do produto?)
+
+*O que faz o projeto? 
+A luz noturna para aquários busca entregar um ambiente clamo e tranquilo para o peixe e seu dono durante toda a noite. 
+
+*Quais tecnologias usa? 
+Arduino UNO, LDR, Jumpers, resistores, chave táctil push-button, luzes LED.
+
+*Como o usuário controla ele? 
+Ao final da tarde, com o auxílio de um LDR, as luzes ascenderão e apagarão automaticamente (em aproximados 25 lúmens ou menos). Sendo assim, as luzes serão ativadas ao anoitecer e, ao amanhecer, as luzes serão desativadas. É possível também ligar e desligar a qualquer instante apertando o botão liga/desliga.  
 
 
 ***
