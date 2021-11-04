@@ -10,7 +10,7 @@ Clicando nos grupos, abrirá a página wiki com o histórico de pesquisa de cada
 
 * [[Projeto 1: Nome do projeto]] | [texto do link](https://endereco.do.link.com) | 
 * [[Projeto 2: Nome do projeto]] | [texto do link](https://endereco.do.link.com) | 
-* [[Projeto 3: Nome do projeto]] | [texto do link](https://endereco.do.link.com) | 
+* [[Projeto 3: Lixeira automática]] | [texto do link](https://endereco.do.link.com) | 
 * [[Projeto 4: Nome do projeto]] | [texto do link](https://endereco.do.link.com) | 
 * [[Projeto 5: Nome do projeto]] | [texto do link](https://endereco.do.link.com) | 
 * [[Projeto 6: Nome do projeto]] | [texto do link](https://endereco.do.link.com) | 
