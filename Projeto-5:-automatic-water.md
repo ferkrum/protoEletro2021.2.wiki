@@ -4,8 +4,9 @@
 
 O projeto a ser desenvolvido tem como funcionalidade, regar as plantas onde ele for colocado durante um intervalo de tempo. ex: Toda noite ele despeja x quantidade de água no vaso da planta.
 
-O usuário define o intervalo de tempo para a planta ser regada ex:(10h,24h,72h) e instala ela junto ao vaso da planta para que o dispositivo possa fazer a rega. 
+O usuário define o intervalo de tempo para a planta ser regada ex:(10h,24h,72h) e instala ela junto ao vaso da planta para que o dispositivo possa fazer a rega. Além disso, através de um sensor de umidade, se o solo não estiver recebendo a quantidade desejada de água ele realiza uma rega adicional 
 
+Materiais previstos: Display de Led, Botões, sensor para monitorar o nível de água, bomba para água, sensor de umidade
 
 
 ***
