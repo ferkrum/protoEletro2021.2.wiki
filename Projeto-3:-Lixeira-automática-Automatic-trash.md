@@ -12,8 +12,6 @@ Quais tecnologias usa?
 Como o usuário controla?
 É controlado apenas com a aproximação da sua mão na frente do sensor.
 
-
-O produto se porta da seguinte maneira, ele se encontra fechado com a luz vermelha o acesso ocorre a partir da aproximação de tantos cm estipulado, posteriormente é aberto o recipiente já mudando a cor para o led verde para identificar que você já pode descartar o que deseja.
 ***
 
 ## Aluno responsável pelo projeto: 
