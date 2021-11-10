@@ -1,6 +1,8 @@
 # Cama iluminada
 
-(O que faz o projeto, quais tecnologias usa, como o usuário controla ele? Qual o comportamento esperado do produto?)
+(O projeto visa iluminar uma área para quando a pessoa for sair da cama no escuro o Led possa acender, facilitando a vida e um cuidado para evitar eventuais quedas. Os componentes seriam: uma fita de Led, arduino, sensor de presença (pir ou o sensor ultra-sônico). 
+
+
 
 
 ***
@@ -33,6 +35,12 @@ s17: Entrega do projeto / Apresentação.
 ***
 
 Referências: 
+
+https://blogmasterwalkershop.com.br/arduino/como-usar-com-arduino-sensor-pir-detector-de-movimento
+
+https://create.arduino.cc/projecthub/t3chflicks/motion-sensing-under-bed-lights-afe384?ref=search&ref_id=Bed%20with%20led&offset=2
+
+
 
 * [Ref1](https://vimeo.com/330273294)
 
