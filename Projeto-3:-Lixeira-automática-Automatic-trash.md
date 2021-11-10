@@ -36,6 +36,9 @@ Como o usuário controla?
 
 
 S13: Criação desse documento.
+Imagens de referências
+![Lixeira automática ](https://hackster.imgix.net/uploads/attachments/927192/photo4922607222656182443_NQlU0aM9fM.jpg?auto=compress%2Cformat&w=680&h=510&fit=max)
+
 S14: 
 S15: 
 S16:  
