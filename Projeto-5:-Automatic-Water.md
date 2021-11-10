@@ -48,4 +48,6 @@ Referências:
 * [Ref3] https://create.arduino.cc/projecthub/millerman4487/diy-plant-moisture-sensor-474543?ref=tag&ref_id=water&offset=7
 
 * [Ref4] https://create.arduino.cc/projecthub/ioarvanit/plant-watering-alarm-system-with-arduino-1b15cc?ref=tag&ref_id=water&offset=25
+* [Ref5] https://www.amazon.com/RAINPOINT-Automatic-Watering-Irrigation-Customizable/dp/B093LFH7NM/ref=sr_1_6?keywords=indoor+watering+system+for+plants&qid=1636588183&sr=8-6 IMAGENS
+* [Ref6] https://create.arduino.cc/projecthub/neetithakur/automatic-plant-watering-system-using-arduino-uno-8764ba
 
