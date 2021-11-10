@@ -2,10 +2,12 @@
 
 (O que faz o projeto, quais tecnologias usa, como o usuário controla ele? Qual o comportamento esperado do produto?)
 
+O que o projeto faz?
 1° A lixeira abre a tampa somente quando sua mão estiver próxima do sensor
 2° Será possível medir a quantidade de lixo que a no recipiente, dividido em três fazes (vazio/médio/cheio), os indicadores visíveis serão leds coloridos.
 
-Suas tecnologias são: Sensor ultrassónico, servo motor, placa Arduino, leds,...       
+Quais suas tecnologias? 
+Elas são: Sensor ultrassónico, servo motor, placa Arduino, leds,...       
 O usuário controla o produto apenas com sua aproximação.
 O produto se porta da seguinte maneira, ele se encontra fechado com a luz vermelha o acesso ocorre a partir da aproximação de tantos cm estipulado, posteriormente é aberto o recipiente já mudando a cor para o led verde para identificar que você já pode descartar o que deseja.
 ***
