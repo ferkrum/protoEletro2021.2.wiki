@@ -7,7 +7,7 @@ O que o projeto faz?
 2° Será possível medir a quantidade de lixo que à no recipiente, dividido em três fazes (vazio/médio/cheio), os indicadores visíveis serão leds coloridos.
 
 Quais tecnologias usa? 
-02 Sensores ultrassónicos, 01 servo motor, 01 Arduino UNO , 03 leds e 03 resistores.     
+02 Sensores ultrassônicos, 01 servo motor, 01 Arduino UNO , 03 leds e 03 resistores.     
 
 Como o usuário controla?
 É controlado apenas com a aproximação da sua mão na frente do sensor.
@@ -95,6 +95,7 @@ void  loop ()
 
 
 ![Lixeira automática ](https://hackster.imgix.net/uploads/attachments/927192/photo4922607222656182443_NQlU0aM9fM.jpg?auto=compress%2Cformat&w=680&h=510&fit=max)
+
 #include  <Ultrasonic.h>
 #include  <Wire.h>
 #include  <LiquidCrystal_I2C.h>
@@ -167,7 +168,20 @@ if(cmMsec<15 && qte<capacidade){
   }
   atraso ( 200 );
 }
-S15: 
+S15: Componentes valores:
+02 Sensor Ultrassônico R$ 35,00 cada;
+Micro Servo R$ 26,00;
+3 leds R$ 0,65 cada;
+3 Resistores 1K R$ 0,20 cada;
+Placa Arduino + cabo USB R$40,00;
+Cabo Macho x fêmea e Fêmea x Fêmea R$ 1,00 cada;
+Placa de ensaio R$ 19,00 (opcional);
+Lixeira de pedal 7 Litros R$ 26,00.
+Total: R$ 203,55 
+
+
+
+
 S16:  
 s17: Entrega do projeto / Apresentação.
 
