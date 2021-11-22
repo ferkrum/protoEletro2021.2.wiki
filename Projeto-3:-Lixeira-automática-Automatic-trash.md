@@ -194,7 +194,7 @@ Total: R$ 203,55
 
 
 Modelo da lixeira 
-![](https://ariplas.com.br/produto/317-lixeira-de-pedal-quadrada-13l)
+![modelo](317-lixeira-de-pedal-quadrada-13l_m.jpg)
 
 
 
