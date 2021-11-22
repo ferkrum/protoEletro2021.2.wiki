@@ -194,7 +194,7 @@ Total: R$ 203,55
 
 
 Modelo da lixeira 
-![modelo](317-lixeira-de-pedal-quadrada-13l_m.jpg)
+![modelo](https://www.google.com/search?q=lixeira+quadrada+de+pedal+7+litros&sxsrf=AOaemvLeVlkNQp_yPGQdlFfgYUkmvbZ4ww:1637541867652&source=lnms&tbm=isch&sa=X&ved=2ahUKEwjaxc3q3qr0AhUfpJUCHUmrDd8Q_AUoAnoECAEQBA&biw=1517&bih=631&dpr=0.9#imgrc=cBkhxqHjwGsxVM&imgdii=lNCaX93OsQBjQM)
 
 
 
