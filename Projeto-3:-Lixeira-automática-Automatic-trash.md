@@ -192,13 +192,6 @@ Lixeira de pedal 7 Litros R$ 26,00.
 Total: R$ 203,55 
 
 
-
-Modelo da lixeira
-![modelo](317-lixeira-de-pedal-quadrada-13l_m.jpg) 
-
-
-
-
 S16:  
 s17: Entrega do projeto / Apresentação.
 
