@@ -168,6 +168,9 @@ if(cmMsec<15 && qte<capacidade){
   }
   atraso ( 200 );
 }
+
+
+
 S15: Componentes valores:
 02 Sensor Ultrassônico R$ 35,00 cada;
 Micro Servo R$ 26,00;
