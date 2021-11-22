@@ -92,6 +92,81 @@ void  loop ()
     }
   }
 }   
+
+
+![Lixeira automática ](https://hackster.imgix.net/uploads/attachments/927192/photo4922607222656182443_NQlU0aM9fM.jpg?auto=compress%2Cformat&w=680&h=510&fit=max)
+#include  <Ultrasonic.h>
+#include  <Wire.h>
+#include  <LiquidCrystal_I2C.h>
+#include  <Servo.h>
+
+#define SERVO 5
+#define pino_trigger 7
+#define pino_echo 6
+#define capacidade 10
+
+Servo  s ; 
+ pos int ,  qte = 0 ;
+ 
+LiquidCrystal_I2C  lcd ( 0x27 , 2 , 1 , 0 , 4 , 5 , 6 , 7 , 3 ,  POSITIVO );
+
+Ultrassônico  ultrassônico ( pino_trigger ,  pino_echo );
+ 
+void  setup () 
+{
+  pinMode ( 8 ,  SAÍDA );
+  pinMode ( 9 ,  SAÍDA );
+  pinMode ( 12 ,  SAÍDA );
+  s . anexar ( SERVO );
+  s . escrever ( 180 );
+  lcd . começar  ( 16 , 2 );
+}
+ 
+void  loop ()
+{
+  if ( qte < capacidade ) {
+    digitalWrite ( 8 ,  1 );
+    digitalWrite ( 9 ,  0 );
+    digitalWrite(12, 0);
+    lcd.setCursor(0,0);
+    lcd.print("Me Jogue um Lixo");
+    lcd.setCursor(0,1);
+    lcd.print("Num de lixos: ");
+    lcd.setCursor(15,1);
+    lcd.print(qte);
+  }
+  
+  else{
+    digitalWrite(8, 0);
+    digitalWrite(9, 1);
+    lcd.clear();
+    lcd.setCursor(0,0);
+    lcd.print("Estou Lotado :(");
+    lcd.setCursor(3,1);
+    lcd.print("Me Troque");
+    digitalWrite(12, 1);
+  }
+  
+  float cmMsec;
+  long microsec = ultrasonic.timing();
+  cmMsec = ultrasonic.convert(microsec, Ultrasonic::CM);
+  
+if(cmMsec<15 && qte<capacidade){
+   for(pos = 300; pos >0; pos--){
+      s.write(pos);
+      delay(5);
+   }
+  delay(1500);
+  
+  para ( pos  =  0 ;  pos  <=  300 ;  pos ++ ) {
+      s . escrever ( pos );
+      atraso ( 5 );
+  }
+  
+  qte ++ ;
+  }
+  atraso ( 200 );
+}
 S15: 
 S16:  
 s17: Entrega do projeto / Apresentação.
