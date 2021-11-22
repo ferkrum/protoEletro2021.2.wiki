@@ -172,14 +172,23 @@ if(cmMsec<15 && qte<capacidade){
 
 
 S15: Componentes valores:
+
 02 Sensor Ultrassônico R$ 35,00 cada;
+
 Micro Servo R$ 26,00;
+
 3 leds R$ 0,65 cada;
+
 3 Resistores 1K R$ 0,20 cada;
+
 Placa Arduino + cabo USB R$40,00;
+
 Cabo Macho x fêmea e Fêmea x Fêmea R$ 1,00 cada;
+
 Placa de ensaio R$ 19,00 (opcional);
+
 Lixeira de pedal 7 Litros R$ 26,00.
+
 Total: R$ 203,55 
 
 
