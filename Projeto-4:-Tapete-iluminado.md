@@ -1,6 +1,6 @@
-# Cama iluminada
+# Tapete iluminado 
 
-(O projeto visa iluminar uma área para quando a pessoa for sair da cama no escuro o Led possa acender, facilitando a vida e um cuidado para evitar eventuais quedas. Os componentes seriam: uma fita de Led, arduino, sensor de presença (pir ou o sensor ultra-sônico). 
+(O projeto visa iluminar uma área para quando a pessoa for sair da cama no escuro o Led possa acender, facilitando a vida e um cuidado para evitar eventuais quedas). Os componentes seriam: uma fita de Led, arduino, sensor de peso, módulo, alimentação 5 V.
 
 
 
@@ -27,8 +27,8 @@
 
 
 S13: Criação desse documento.
-S14: 
-S15: 
+S14: Pesquisa sobre o produto 
+S15: Alteração do produto a ser iluminado.
 S16:  
 s17: Entrega do projeto / Apresentação.
 
