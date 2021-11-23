@@ -42,6 +42,9 @@ https://create.arduino.cc/projecthub/t3chflicks/motion-sensing-under-bed-lights-
 
 https://www.filipeflop.com/blog/acendendo-uma-lampada-com-sensor-de-presenca/
 
+https://www.usinainfo.com.br/sensor-de-peso-arduino/sensor-de-peso-celula-de-carga-50kg-para-arduino-2573.html
+
+
 
 * [Ref1](https://vimeo.com/330273294)
 
