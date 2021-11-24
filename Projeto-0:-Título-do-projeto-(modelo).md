@@ -1,6 +1,6 @@
 O produto "soap_opera" permite a manipulação de áudio e vídeo através de um controle montado em uma saboneteira. 
 
-![cocho para alimentação de ovelhas](https://github.com/ferkrum/protoEletro2021.2/blob/61d23ec0f851bd28aa823dae48b2bfe1077749b6/Projetos/soap_opera02de23.jpg)
+![soap_opera segurando na mao](https://github.com/ferkrum/protoEletro2021.2/blob/61d23ec0f851bd28aa823dae48b2bfe1077749b6/Projetos/soap_opera02de23.jpg)
 
 ***
 
@@ -11,12 +11,12 @@ Fernando Krum<br>
 
 ## Apresentação (PPT):
 
-* [link para a apresentação](https://docs.google.com/document/d/1wERMKO8cZRB0jXZ1vh7orzqsyQSpc9O5PbwW9rx77AY/edit?usp=sharing)
+* [link para a apresentação](http://ferkrum.com/blog/portfolio/soap_opera-no-descontrole-do-proximocapitulo/)
 
 
 ## Vídeo:
 
-* [Apresentação do projeto em vídeo GrauB](https://link)
+* [Apresentação do projeto em vídeo GrauB](https://www.youtube.com/watch?v=lBN0tfOTQtM)
 
 ***
 
