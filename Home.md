@@ -6,7 +6,7 @@ Clicando nos grupos, abrirá a página wiki com o histórico de pesquisa de cada
 *_Cada aluno é responsável pela sua própria documentação e pelo funcionamento correto dos links para seus documentos e vídeos._ 
 
 
-![texto alternativo](/protoeletroGithub.png "descrição")
+![texto alternativo](https://github.com/ferkrum/protoEletro2021.2/blob/main/protoeletroGithub.png "descrição")
 
 ## Projetos
 
