@@ -8,14 +8,14 @@ Clicando nos grupos, abrirá a página wiki com o histórico de pesquisa de cada
 
 ![texto alternativo](https://github.com/ferkrum/protoEletro2021.2/blob/main/protoeletroGithub.png "descrição")
 
-## Projetos
+## Projetos Finais
 
-* [[Projeto 1: Alimentador para Ovinos]]
-* [[Projeto 2: Nome do projeto]]
-* [[Projeto 3: Lixeira automática Automatic trash]]
-* [[Projeto 4: Tapete iluminado]]
-* [[Projeto 5: automatic water]]
-* [[Projeto 6: Aquarium Night Light]]
+* [[Projeto 1: Alimentador para Ovinos]] (Alexandre Devit)
+* [[Projeto 2: Nome do projeto]] (Beatriz Severo)
+* [[Projeto 3: Lixeira automática Automatic trash]] (Caroline Adam)
+* [[Projeto 4: Tapete iluminado]] (Liv Miyoshi)
+* [[Projeto 5: Automatic Water]] (Luana Kiewel)
+* [[Projeto 6: Aquarium Night Light]] (Victor Chamun)
 
 
 
