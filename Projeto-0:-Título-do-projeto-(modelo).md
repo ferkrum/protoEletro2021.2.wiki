@@ -2,6 +2,8 @@ O produto "soap_opera" permite a manipulação de áudio e vídeo através de um
 
 ![soap_opera segurando na mao](https://github.com/ferkrum/protoEletro2021.2/blob/61d23ec0f851bd28aa823dae48b2bfe1077749b6/Projetos/soap_opera02de23.jpg)
 
+![soap_opera esquematico](https://github.com/ferkrum/protoEletro2021.2/blob/61d23ec0f851bd28aa823dae48b2bfe1077749b6/Projetos/soap_opera_2.jpg)
+
 ***
 
 ## Aluno responsável pelo projeto
