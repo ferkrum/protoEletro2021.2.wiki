@@ -1,5 +1,3 @@
-# Mudança do titulo do projeto
-
 (Alimentador para ovinos e outros animais, placa de Arduino ,timer e servo motor, botões de acionamento manual  , programação e timer e modo manual-Alimentar de modo automático e dosado a quantidade de ração dos animais ?)
 
 
