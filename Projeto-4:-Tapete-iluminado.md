@@ -6,8 +6,6 @@
 ![minha imagem](https://github.com/ferkrum/protoEletro2021.2/blob/1d1f548ffc23fdf5a7d6f111b4c67be41f9d997a/Projetos/41dnav7158L.jpg)
 
 
-![dgdfghfdghdfg](https://http2.mlstatic.com/D_NQ_NP_2X_606728-MLB46457527843_062021-F.webp)
-
 
 
 ***
