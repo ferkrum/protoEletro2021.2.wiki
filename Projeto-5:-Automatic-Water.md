@@ -6,8 +6,7 @@ O projeto a ser desenvolvido tem como funcionalidade, regar as plantas onde ele 
 
 O usuário define o intervalo de tempo para a planta ser regada ex:(10h,24h,72h) e instala ela junto ao vaso da planta para que o dispositivo possa fazer a rega. Além disso, através de um sensor de umidade, se o solo não estiver recebendo a quantidade desejada de água ele realiza uma rega adicional 
 
-Materiais previstos: Display de Led, Botões, sensor para monitorar o nível de água, bomba para água, sensor de umidade
-
+Materiais previstos: Sensor de umidade, bomba de água, módulo relé, led, buzzer 
 
 ***
 
@@ -32,8 +31,8 @@ Materiais previstos: Display de Led, Botões, sensor para monitorar o nível de 
 
 
 S13: Criação desse documento.
-S14: 
-S15: 
+S14: pesquisa de referências e projetos similares
+S15: orientação, planejamento e definição dos componentes- simulação tinkercad
 S16:  
 s17: Entrega do projeto / Apresentação.
 
