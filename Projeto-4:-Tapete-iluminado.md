@@ -14,7 +14,7 @@
 
 ## Documentos:
 
-* [doc1](https://docs.google.com/document/d/1wERMKO8cZRB0jXZ1vh7orzqsyQSpc9O5PbwW9rx77AY/edit?usp=sharing)
+
 
 
 ## Vídeos:
@@ -43,6 +43,8 @@ https://create.arduino.cc/projecthub/t3chflicks/motion-sensing-under-bed-lights-
 https://www.filipeflop.com/blog/acendendo-uma-lampada-com-sensor-de-presenca/
 
 https://www.usinainfo.com.br/sensor-de-peso-arduino/sensor-de-peso-celula-de-carga-50kg-para-arduino-2573.html
+
+https://www.familiastem.com.br/projeto-tapete-com-alarme/
 
 
 
