@@ -1,10 +1,11 @@
-O produto "" permite a 
+O produto "soap_opera" permite a manipulação de áudio e vídeo através de um controle montado em uma saboneteira. 
 
+![cocho para alimentação de ovelhas](Projetos/soap_opera02de23.jpg)
 
 ***
 
 ## Aluno responsável pelo projeto
-Nome do aluno <br>
+Fernando Krum<br>
 
 ***
 
