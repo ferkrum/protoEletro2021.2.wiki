@@ -2,7 +2,7 @@
 
 (O projeto visa iluminar uma área para quando a pessoa for sair da cama no escuro o Led possa acender, facilitando a vida e um cuidado para evitar eventuais quedas). Os componentes seriam: uma fita de Led, arduino, sensor de peso, módulo, alimentação 5 V.
 
-
+![soap_opera segurando na mao](https://github.com/ferkrum/protoEletro2021.2/blob/61d23ec0f851bd28aa823dae48b2bfe1077749b6/Projetos/soap_opera02de23.jpg)
 
 
 ***
