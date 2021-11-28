@@ -16,9 +16,10 @@
 ***
 
 ## Documentos:
+https://www.tinkercad.com/things/5oQD2vbwYEM-exquisite-vihelmo-snaget/editel?tenant=circuits
 
 
-
+![](https://www.familiastem.com.br/projeto-tapete-com-alarme/)
 
 ## Vídeos:
 
@@ -32,7 +33,7 @@
 S13: Criação desse documento.
 S14: Pesquisa sobre o produto 
 S15: Alteração do produto a ser iluminado.
-S16:  
+S16: Preparacao do prototipo e da apresentacao
 s17: Entrega do projeto / Apresentação.
 
 ***
