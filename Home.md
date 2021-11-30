@@ -11,7 +11,7 @@ Clicando nos grupos, abrirá a página wiki com o histórico de pesquisa de cada
 ## Projetos Finais
 
 * [[Projeto 1: Alimentador para Ovinos]] (Alexandre Devit)
-* [[Projeto 2: Nome do projeto]] (Beatriz Severo)
+* [[Projeto 2: Coçador para Pets Automático]] (Beatriz Severo)
 * [[Projeto 3: Lixeira automática Automatic trash]] (Caroline Adam)
 * [[Projeto 4: Tapete iluminado]] (Liv Miyoshi)
 * [[Projeto 5: Automatic Water]] (Luana Kiewel)
