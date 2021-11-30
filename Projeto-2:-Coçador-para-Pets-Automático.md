@@ -100,7 +100,5 @@ s17: Entrega do projeto / Apresentação.
 
 Referências: 
 
-* [Ref1](https://vimeo.com/330273294)
-
-* [Ref2](https://vimeo.com/330273294)
+* [Ref1](https://www.youtube.com/watch?v=38ebkQwbjYY&t=903s)
 
