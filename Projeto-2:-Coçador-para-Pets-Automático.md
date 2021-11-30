@@ -85,7 +85,10 @@ void loop(){
 }
 ```
 S15: Imagens do protótipo <br>
-![projeto](https://imgur.com/rxR5Ipx)
+
+[https://imgur.com/gallery/YneEL3S](Imagens do Projeto)
+
+
 S16:  
 s17: Entrega do projeto / Apresentação.
 
