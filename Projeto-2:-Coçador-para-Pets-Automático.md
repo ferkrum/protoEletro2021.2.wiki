@@ -16,7 +16,7 @@ Feito isso, as duas escovas começam a rotacionar com o auxilio dos servo motore
 
 ## Aluno responsável pelo projeto: 
 
- Beatriz de Almeida Severo <br>
+ Beatriz Severo <br>
 
 ***
 
@@ -28,6 +28,8 @@ Feito isso, as duas escovas começam a rotacionar com o auxilio dos servo motore
 ## Vídeos:
 
 * [Apresentação do projeto em vídeo GrauB](https://link)
+[https://imgur.com/gallery/YneEL3S](Imagens do Projeto)
+
 
 ***
 
@@ -84,10 +86,11 @@ void loop(){
   giroFinal();
 }
 ```
-S15: Imagens do protótipo <br>
-
-[https://imgur.com/gallery/YneEL3S](Imagens do Projeto)
-
+S15: Imagens do protótipo
+![](https://i.imgur.com/EIJap6x.jpg)
+![](https://i.imgur.com/47fYVnM.jpeg)
+![](https://i.imgur.com/xzs2PII.jpeg)
+![](https://i.imgur.com/eSvPf7D.jpeg)
 
 S16:  
 s17: Entrega do projeto / Apresentação.
