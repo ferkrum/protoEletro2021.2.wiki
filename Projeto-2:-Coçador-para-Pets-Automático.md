@@ -28,7 +28,6 @@ Feito isso, as duas escovas começam a rotacionar com o auxilio dos servo motore
 ## Vídeos:
 
 * [Apresentação do projeto em vídeo GrauB](https://link)
-[https://imgur.com/gallery/YneEL3S](Imagens do Projeto)
 
 
 ***
@@ -56,7 +55,6 @@ void setup ()
 {
   s_1.attach(SERVO_1);
   s_2.attach(SERVO_2);
-  //  Serial.begin(9600);
   // Inicia as posições do servo motor na posição 0
   s_1.write(0);
   s_2.write(0);
@@ -82,10 +80,12 @@ void giroFinal(){
 
 void loop(){
   giroInicial();
-  delay(100); //meio segundo
+  delay(100);
   giroFinal();
 }
 ```
+
+
 S15: Imagens do protótipo
 ![](https://i.imgur.com/EIJap6x.jpg)
 ![](https://i.imgur.com/47fYVnM.jpeg)
