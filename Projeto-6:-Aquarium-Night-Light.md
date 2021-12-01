@@ -25,7 +25,7 @@ Ao final da tarde, com o auxílio de um LDR, as luzes ascenderão e apagarão au
 
 ## Apresentação (PPT):
 
-* [doc1]()
+* [doc1](https://www.canva.com/design/DAExViQmr8w/aFhfI898RQVTXs99AYNZAA/view?utm_content=DAExViQmr8w&utm_campaign=designshare&utm_medium=link&utm_source=sharebutton)
 
 
 ## Vídeos:
