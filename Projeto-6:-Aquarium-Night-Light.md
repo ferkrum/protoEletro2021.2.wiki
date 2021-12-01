@@ -41,7 +41,7 @@ S13: Criação desse documento.
 
 S14: Testes com Tinkercad.
 
-![Teste com Tinkercad](https://drive.google.com/file/d/1aNFpCVzCRnEqG7brfzKtHHzmDonJX3iF/view?usp=sharing)
+![Teste com Tinkercad](https://imgur.com/hwDvZYs)
 
 S15: Inicio da prototipagem.
 
