@@ -83,9 +83,13 @@ S16: Código atual e futuras mudanças.
 
 *Código utilizado na criação do projeto Aquarium Night Light.
 
-- Caixa para Arduino Uno e LDR
+- Caixa para Arduino Uno e suporte ajustável LDR
 
-![Caixa para Arduino Uno e LDR](https://i.imgur.com/nk3zAA7.jpg)
+![Caixa para Arduino Uno e suporte LDR](https://i.imgur.com/nk3zAA7.jpg)
+
+- Caixa para Arduino Uno
+
+![Caixa para Arduino](https://i.imgur.com/XegqLj7.jpg)
 
 - Suporte ajustável para LED 
 
