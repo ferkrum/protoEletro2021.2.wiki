@@ -39,6 +39,8 @@ Ao final da tarde, com o auxílio de um LDR, as luzes ascenderão e apagarão au
 
 S13: Criação desse documento.
 
+![Inspiração](https://i.imgur.com/LVUBje7.jpg)
+
 S14: Testes com Tinkercad.
 
 ![Teste com Tinkercad](https://i.imgur.com/hwDvZYs.jpg)
