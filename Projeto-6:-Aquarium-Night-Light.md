@@ -39,33 +39,63 @@ Ao final da tarde, com o auxílio de um LDR, as luzes ascenderão e apagarão au
 
 S13: Criação desse documento.
 
+- Imagem de inspiração para a criação do projeto
+
 ![Inspiração](https://i.imgur.com/LVUBje7.jpg)
 
 S14: Testes com Tinkercad.
+
+- Primeiro teste
 
 ![Teste com Tinkercad](https://i.imgur.com/hwDvZYs.jpg)
 
 S15: Inicio da prototipagem.
 
 - Primeira idealização
+
 ![Primeiro sketch funcionamento protótipo](https://i.imgur.com/F6L10h2.png)
 
-- Primeiros Sketches
+- Primeiros Sketches do protótipo
 
 ![Primeiro sketch protótipo](https://i.imgur.com/ri3Abv8.jpg)
 
 S16: Código atual e futuras mudanças.
 
-- Código Principal
+- Código Principal LDR
+
 ![Código principal](https://i.imgur.com/hA6pplT.jpg)
 
-- Código Botão
+*Código utilizado na criação do projeto Aquarium Night Light.
+
+- Código Botão a ser implementado
+
 ![Código Botão](https://i.imgur.com/91afB7i.jpg)
 
-- Código teste
+*Este código faz com que o botão ascenda e apague as luzes, independentemente da função do LDR.
+
+- Código teste 
+
 ![Código teste](https://i.imgur.com/eqa7km7.jpg)
 
+*Por hora faz as luzes acenderem e apagarem quando pressionado botão, porém a luz não apaga e volta a ascender quando acontecem mudanças de luminosidade.
+
 s17: Entrega do projeto / Apresentação.
+
+-Componentes utilizados:
+
+LDR - R$0,52
+
+LED SMD 5050 5V - R$15,90*
+
+Cabo extensor USB - R$11,16
+
+Cabos fêmea/macho - R$9,90
+
+Arduino UNO - R$29,99
+
+LEGO - R$00,00
+
+Total = R$67,47
 
 ***
 
