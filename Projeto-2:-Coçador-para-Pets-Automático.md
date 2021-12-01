@@ -27,7 +27,7 @@ Feito isso, as duas escovas começam a rotacionar com o auxilio dos servo motore
 
 ## Vídeos:
 
-* [Apresentação do projeto em vídeo GrauB](https://link)
+* [Apresentação do projeto em vídeo GrauB](https://youtu.be/gS4FvrtJ0rM)
 
 
 ***
