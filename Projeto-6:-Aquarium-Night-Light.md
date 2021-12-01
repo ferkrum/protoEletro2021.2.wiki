@@ -30,7 +30,7 @@ Ao final da tarde, com o auxílio de um LDR, as luzes ascenderão e apagarão au
 
 ## Vídeos:
 
-* [Apresentação do projeto em vídeo GrauB](https://drive.google.com/drive/folders/10cRDq6mvJixQVCPSq-gCAtMmFPjOjHI8?usp=sharing)
+* [Apresentação do projeto em vídeo GrauB](https://youtu.be/r24tDtU9wI0)
 
 ***
 
