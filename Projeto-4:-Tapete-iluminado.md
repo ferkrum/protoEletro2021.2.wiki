@@ -16,6 +16,9 @@ Os componentes seriam: uma fita de Led, um arduino, 5 botões, um módulo, uns j
       Liv Miyoshi 
 ***
 
+## Apresentação (PPT):
+https://www.tinkercad.com/things/5oQD2vbwYEM-exquisite-vihelmo-snaget/editel?tenant=circuits
+
 ## Documentos:
 https://www.tinkercad.com/things/5oQD2vbwYEM-exquisite-vihelmo-snaget/editel?tenant=circuits
 
