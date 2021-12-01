@@ -8,11 +8,11 @@ A luz noturna para aquários busca entregar um ambiente clamo e tranquilo para o
 
 Quais tecnologias usa? 
 
-Arduino UNO, LDR, Jumpers, resistores, chave táctil push-button, luzes LED...
+Arduino UNO, LDR, jumpers, resistores, LED SMD 5050 5V, cabo extensor USB.
 
 Como o usuário controla ele? 
 
-Ao final da tarde, com o auxílio de um LDR, as luzes ascenderão e apagarão automaticamente (em aproximados 25 lúmens ou menos). Sendo assim, as luzes serão ativadas ao anoitecer e, ao amanhecer, as luzes serão desativadas. É possível também ligar e desligar a qualquer instante apertando o botão liga/desliga.  
+Ao final da tarde, com o auxílio de um LDR, as luzes ascenderão e apagarão automaticamente. Sendo assim, as luzes serão ativadas ao anoitecer e, ao amanhecer, as luzes serão desativadas. É possível também ligar e desligar a LED com o controle.  
 
 
 ***
@@ -38,9 +38,13 @@ Ao final da tarde, com o auxílio de um LDR, as luzes ascenderão e apagarão au
 
 
 S13: Criação desse documento.
-S14: 
-S15: 
-S16:  
+
+S14: Testes com Tinkercad.
+
+S15: Inicio da prototipagem.
+
+S16: Código atual e futuras mudanças.
+
 s17: Entrega do projeto / Apresentação.
 
 ***
@@ -50,4 +54,6 @@ Referências:
 * [Ref1](https://vimeo.com/330273294)
 
 * [Ref2](https://vimeo.com/330273294)
+
+* [Ref3](http://www.martyncurrey.com/switching-things-on-and-off-with-an-arduino/)
 
