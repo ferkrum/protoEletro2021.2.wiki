@@ -1,6 +1,6 @@
 # Aquarium Night Light
 
-![Imagem 1](https://i.imgur.com/3cLmOF9.jpg)
+![Imagem 1](https://i.imgur.com/w9J1jH7.jpg)
 
 - O que faz o projeto? 
 
@@ -14,6 +14,11 @@ Arduino UNO, LDR, jumpers, resistores, LED SMD 5050 5V, cabo extensor USB.
 
 Ao final da tarde, com o auxílio de um LDR, as luzes ascenderão e apagarão automaticamente. Sendo assim, as luzes serão ativadas ao anoitecer e, ao amanhecer, as luzes serão desativadas. É possível também ligar e desligar a LED com o controle.  
 
+- MODOS 
+
+![MODO 1](https://i.imgur.com/qyhksJp.jpg)
+
+![MODO 2](https://i.imgur.com/fQBeoRk.jpg)
 
 ***
 
