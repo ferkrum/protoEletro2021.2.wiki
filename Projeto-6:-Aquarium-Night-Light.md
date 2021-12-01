@@ -47,9 +47,23 @@ S14: Testes com Tinkercad.
 
 S15: Inicio da prototipagem.
 
+- Primeira idealização
 ![Primeiro sketch funcionamento protótipo](https://i.imgur.com/F6L10h2.png)
 
+- Primeiros Sketches
+
+(https://i.imgur.com/ri3Abv8.jpg)
+
 S16: Código atual e futuras mudanças.
+
+- Código Principal
+(https://i.imgur.com/hA6pplT.jpg)
+
+- Código Botão
+(https://i.imgur.com/91afB7i.jpg)
+
+- Código teste
+(https://i.imgur.com/eqa7km7.jpg)
 
 s17: Entrega do projeto / Apresentação.
 
