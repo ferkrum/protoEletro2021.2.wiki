@@ -1,4 +1,5 @@
 # Lixeira automática
+![](DSC_0911.JPG)
 
 (O que faz o projeto, quais tecnologias usa, como o usuário controla ele? Qual o comportamento esperado do produto?)
 
