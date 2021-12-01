@@ -1,7 +1,5 @@
 # Aquarium Night Light
 
-(O que faz o projeto, quais tecnologias usa, como o usuário controla ele? Qual o comportamento esperado do produto?)
-
 O que faz o projeto? 
 
 A luz noturna para aquários busca entregar um ambiente clamo e tranquilo para o peixe e seu dono durante toda a noite. 
