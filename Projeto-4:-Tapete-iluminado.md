@@ -52,6 +52,8 @@ https://www.usinainfo.com.br/sensor-de-peso-arduino/sensor-de-peso-celula-de-car
 https://www.familiastem.com.br/projeto-tapete-com-alarme/
 
 
+https://labdegaragem.com/profiles/blogs/tutorial-controle-de-fita-de-led-enderecada
+
 
 * [Ref1](https://vimeo.com/330273294)
 
