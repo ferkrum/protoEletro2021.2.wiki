@@ -47,6 +47,8 @@ S14: Testes com Tinkercad.
 
 S15: Inicio da prototipagem.
 
+![Primeiro sketch funcionamento protótipo]https://i.imgur.com/F6L10h2.png
+
 S16: Código atual e futuras mudanças.
 
 s17: Entrega do projeto / Apresentação.
