@@ -17,7 +17,7 @@ Os componentes seriam: uma fita de Led, um arduino, 5 botões, um módulo, uns j
 ***
 
 ## Apresentação (PPT):
-https://www.tinkercad.com/things/5oQD2vbwYEM-exquisite-vihelmo-snaget/editel?tenant=circuits
+
 
 ## Documentos:
 https://www.tinkercad.com/things/5oQD2vbwYEM-exquisite-vihelmo-snaget/editel?tenant=circuits
@@ -27,7 +27,8 @@ https://www.tinkercad.com/things/5oQD2vbwYEM-exquisite-vihelmo-snaget/editel?ten
 
 ## Vídeos:
 
-* [Apresentação do projeto em vídeo GrauB](https://link)
+* https://youtu.be/mk5Se9ctuX0 
+
 
 ***
 
@@ -44,6 +45,8 @@ s17: Entrega do projeto / Apresentação.
 
 Referências: 
 
+https://www.tinkercad.com/things/5oQD2vbwYEM-exquisite-vihelmo-snaget/editel?tenant=circuits
+
 https://blogmasterwalkershop.com.br/arduino/como-usar-com-arduino-sensor-pir-detector-de-movimento
 
 https://create.arduino.cc/projecthub/t3chflicks/motion-sensing-under-bed-lights-afe384?ref=search&ref_id=Bed%20with%20led&offset=2
@@ -58,7 +61,7 @@ https://www.familiastem.com.br/projeto-tapete-com-alarme/
 https://labdegaragem.com/profiles/blogs/tutorial-controle-de-fita-de-led-enderecada
 
 
-* [Ref1](https://vimeo.com/330273294)
+
 
 * [Ref2](https://vimeo.com/330273294)
 
