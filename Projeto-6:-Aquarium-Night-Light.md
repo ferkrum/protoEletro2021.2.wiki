@@ -60,9 +60,11 @@ LEGO - R$00,00
 
 TOTAL = R$67,47
 
-- Imagem de inspiração para a criação do projeto
+- Imagens de inspiração para a criação do projeto
 
-![Inspiração](https://i.imgur.com/LVUBje7.jpg)
+![Inspiração1](https://i.imgur.com/LVUBje7.jpg)
+
+![Inspiração2](https://i.imgur.com/h6Edmaj.png)
 
 S14: Testes com Tinkercad.
 
