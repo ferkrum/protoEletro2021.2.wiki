@@ -20,7 +20,7 @@ Como o usuário controla?
 
 ***
 
-## Apresentação do projeto (PPT):
+## Apresentação (PPT):
 
 
 * [PPT]()
