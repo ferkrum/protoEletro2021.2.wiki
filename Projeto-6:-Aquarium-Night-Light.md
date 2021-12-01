@@ -66,11 +66,15 @@ TOTAL = R$67,47
 
 ![Inspiração2](https://i.imgur.com/h6Edmaj.png)
 
+
+
 S14: Testes com Tinkercad.
 
 - Primeiro teste
 
 ![Teste com Tinkercad](https://i.imgur.com/hwDvZYs.jpg)
+
+
 
 S15: Inicio da prototipagem.
 
@@ -81,6 +85,8 @@ S15: Inicio da prototipagem.
 - Primeiros Sketches do protótipo
 
 ![Primeiro sketch protótipo](https://i.imgur.com/ri3Abv8.jpg)
+
+
 
 S16: Código atual e futuras mudanças.
 
@@ -130,7 +136,9 @@ S16: Código atual e futuras mudanças.
 
 ![Teste com Suporte superior 2](https://i.imgur.com/CZJzdz5.jpg)
 
-*Precisa ser mais firme.
+*Precisa ser mais resistente.
+
+
 
 s17: Entrega do projeto / Apresentação.
 
