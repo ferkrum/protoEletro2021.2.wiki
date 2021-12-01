@@ -2,6 +2,9 @@
 
 
 ***
+(O que faz o projeto, quais tecnologias usa, como o usuário controla ele? Qual o comportamento esperado do produto?) Faz a distribuição de alimentos automatizada para ovinos e outros animais. 
+Quais tecnologias usa? Programação Arduino, componentes do protótipo, servos motores, impressão 3d .
+Como o usuário controla? Através de acionamento no código através do computador e IDE Arduino.
 
 ## Aluno responsável pelo projeto
 Alexandre Devit <br>
@@ -10,7 +13,6 @@ Alexandre Devit <br>
 
 ## Documentos:
 
-* [doc1](https://docs.google.com/document/d/1wERMKO8cZRB0jXZ1vh7orzqsyQSpc9O5PbwW9rx77AY/edit?usp=sharing)
 
 
 ## Vídeos:
