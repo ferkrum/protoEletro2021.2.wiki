@@ -83,6 +83,22 @@ S16: Código atual e futuras mudanças.
 
 *Código utilizado na criação do projeto Aquarium Night Light.
 
+- Caixa para Arduino Uno e LDR
+
+![Caixa para Arduino Uno e LDR](https://i.imgur.com/nk3zAA7.jpg)
+
+- Suporte ajustável para LED 
+
+![Suporte para LED](https://i.imgur.com/oimo3nu.jpg)
+
+- Fonte
+
+![Fonte](https://i.imgur.com/zjG10dH.jpg)
+
+- Suporte superior
+
+![Suporte superior](https://i.imgur.com/518I7I9.jpg)
+
 - Código Botão a ser implementado
 
 ![Código Botão](https://i.imgur.com/91afB7i.jpg)
@@ -95,13 +111,21 @@ S16: Código atual e futuras mudanças.
 
 *Por hora faz as luzes acenderem e apagarem quando pressionado botão, porém a luz não apaga e volta a ascender quando acontecem mudanças de luminosidade.
 
-- Teste com suporte superior 
+- Teste com suporte superior 1
 
-![Teste com Suporte superior](https://i.imgur.com/CZJzdz5.jpg)
+![Teste com Suporte superior 1](https://i.imgur.com/w0p4JW5.jpg)
+
+- Teste com suporte superior 2
+
+![Teste com Suporte superior 2](https://i.imgur.com/CZJzdz5.jpg)
 
 *Precisa ser mais firme.
 
 s17: Entrega do projeto / Apresentação.
+
+- Storyboard Video
+
+![Storyboard](https://i.imgur.com/ocIbzPn.jpg)
 
 ***
 
