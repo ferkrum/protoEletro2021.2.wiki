@@ -4,6 +4,10 @@
 Os componentes seriam: uma fita de Led, um arduino, 5 botões, um módulo, uns jumpers, um protoboard e uma alimentação de 5 V.
 
 ![](52E1B02B-9347-44A3-9CF4-AABE4D7C9EBC.jpeg)
+
+
+
+
 ![a imagem de apresentação do protótipo](http://link)
 
 
@@ -20,7 +24,6 @@ Os componentes seriam: uma fita de Led, um arduino, 5 botões, um módulo, uns j
 
 
 ## Documentos:
-https://www.tinkercad.com/things/5oQD2vbwYEM-exquisite-vihelmo-snaget/editel?tenant=circuits
 
 
 ![](https://www.familiastem.com.br/projeto-tapete-com-alarme/)
@@ -57,6 +60,7 @@ https://www.usinainfo.com.br/sensor-de-peso-arduino/sensor-de-peso-celula-de-car
 
 https://www.familiastem.com.br/projeto-tapete-com-alarme/
 
+https://www.tinkercad.com/things/5oQD2vbwYEM-exquisite-vihelmo-snaget/editel?tenant=circuits
 
 https://labdegaragem.com/profiles/blogs/tutorial-controle-de-fita-de-led-enderecada
 
