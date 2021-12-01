@@ -20,10 +20,10 @@ Como o usuário controla?
 
 ***
 
-## Documentos:
+## Apresentação do projeto (PPT):
 
 
-* [doc1](https://docs.google.com/document/d/1wERMKO8cZRB0jXZ1vh7orzqsyQSpc9O5PbwW9rx77AY/edit?usp=sharing)
+* [PPT]()
 
 
 ## Vídeos:
