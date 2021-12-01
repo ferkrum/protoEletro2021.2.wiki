@@ -39,6 +39,22 @@ Ao final da tarde, com o auxílio de um LDR, as luzes ascenderão e apagarão au
 
 S13: Criação desse documento.
 
+- Componentes utilizados:
+
+LDR - R$0,52
+
+LED SMD 5050 5V - R$15,90*
+
+Cabo extensor USB - R$11,16
+
+Cabos fêmea/macho - R$9,90
+
+Arduino UNO - R$29,99
+
+LEGO - R$00,00
+
+TOTAL = R$67,47
+
 - Imagem de inspiração para a criação do projeto
 
 ![Inspiração](https://i.imgur.com/LVUBje7.jpg)
@@ -79,23 +95,13 @@ S16: Código atual e futuras mudanças.
 
 *Por hora faz as luzes acenderem e apagarem quando pressionado botão, porém a luz não apaga e volta a ascender quando acontecem mudanças de luminosidade.
 
+- Teste com suporte superior 
+
+![Teste com Suporte superior](https://i.imgur.com/CZJzdz5.jpg)
+
+*Precisa ser mais firme.
+
 s17: Entrega do projeto / Apresentação.
-
--Componentes utilizados:
-
-LDR - R$0,52
-
-LED SMD 5050 5V - R$15,90*
-
-Cabo extensor USB - R$11,16
-
-Cabos fêmea/macho - R$9,90
-
-Arduino UNO - R$29,99
-
-LEGO - R$00,00
-
-Total = R$67,47
 
 ***
 
