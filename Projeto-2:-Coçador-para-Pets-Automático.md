@@ -22,7 +22,7 @@ Feito isso, as duas escovas começam a rotacionar com o auxilio dos servo motore
 
 ## Documentos:
 
-* [doc1](https://docs.google.com/document/d/1wERMKO8cZRB0jXZ1vh7orzqsyQSpc9O5PbwW9rx77AY/edit?usp=sharing)
+* [Apresentação do projeto](https://drive.google.com/file/d/1VOGDX-OveeHQ1b2dArGNqRLozE1_kpTx/view?usp=sharing)
 
 
 ## Vídeos:
