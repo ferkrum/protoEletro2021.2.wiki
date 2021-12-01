@@ -16,7 +16,7 @@ Materiais previstos: Sensor de umidade, bomba de água, módulo relé, led, buzz
 
 ***
 
-## Apresentação do projeto (PPT):
+## Apresentação (PPT):
 
 * [PPT](https://link)
 
