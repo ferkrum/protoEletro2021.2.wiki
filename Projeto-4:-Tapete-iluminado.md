@@ -4,7 +4,7 @@
 Os componentes seriam: uma fita de Led, um arduino, 5 botões, um módulo, uns jumpers, um protoboard e uma alimentação de 5 V.
 
 
-![minha imagem](https://github.com/ferkrum/protoEletro2021.2/blob/1d1f548ffc23fdf5a7d6f111b4c67be41f9d997a/Projetos/41dnav7158L.jpg)
+![a imagem de apresentação do protótipo](http://link)
 
 
 
