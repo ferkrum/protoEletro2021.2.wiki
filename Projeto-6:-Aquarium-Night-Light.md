@@ -52,18 +52,18 @@ S15: Inicio da prototipagem.
 
 - Primeiros Sketches
 
-(https://i.imgur.com/ri3Abv8.jpg)
+![Primeiro sketch protótipo](https://i.imgur.com/ri3Abv8.jpg)
 
 S16: Código atual e futuras mudanças.
 
 - Código Principal
-(https://i.imgur.com/hA6pplT.jpg)
+![Código principal](https://i.imgur.com/hA6pplT.jpg)
 
 - Código Botão
-(https://i.imgur.com/91afB7i.jpg)
+![Código Botão](https://i.imgur.com/91afB7i.jpg)
 
 - Código teste
-(https://i.imgur.com/eqa7km7.jpg)
+![Código teste](https://i.imgur.com/eqa7km7.jpg)
 
 s17: Entrega do projeto / Apresentação.
 
