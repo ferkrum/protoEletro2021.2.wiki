@@ -41,7 +41,7 @@ S14: Código
 ```
 #include <Servo.h>
 
-#define SERVO_1 5 // Porta Digital 6 PWM
+#define SERVO_1 5 // Porta Digital 5 PWM
 #define SERVO_2 6 // Porta Digital 6 PWM
 #define POSICAO_INICIAL 0
 #define POSICAO_FINAL 90
