@@ -94,6 +94,8 @@ S15: Inicio da prototipagem.
 
 S16: Código atual e futuras mudanças.
 
+CÓDIGO ATUAL
+
 - Código Principal LDR
 
 ![Código principal](https://i.imgur.com/hA6pplT.jpg)
@@ -115,6 +117,8 @@ S16: Código atual e futuras mudanças.
 - Fonte
 
 ![Fonte](https://i.imgur.com/zjG10dH.jpg)
+
+FUTURAS MUDANÇAS
 
 - Suporte superior
 
