@@ -86,7 +86,11 @@ S15: Inicio da prototipagem.
 
 ![Primeiro sketch protótipo](https://i.imgur.com/ri3Abv8.jpg)
 
+- Primeiro modelo do protótipo
 
+![Primeiro modelo do protótipo](https://i.imgur.com/6y1EDJP.png)
+
+*Acabei tirando as cores vibrantes e o deixei mais regulável.
 
 S16: Código atual e futuras mudanças.
 
