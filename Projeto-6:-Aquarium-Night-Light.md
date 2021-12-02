@@ -148,11 +148,15 @@ FUTURAS MUDANÇAS
 
 
 
-s17: Entrega do projeto / Apresentação.
+s17: Entrega do projeto / Apresentação / Considerações finais.
 
 - Storyboard Video
 
 ![Storyboard](https://i.imgur.com/ocIbzPn.jpg)
+
+CONSIDERAÇÕES FINAIS
+
+- Obtive o resultado desejado com a conclusão do projeto, a LED e LDR funcionaram como planejado. Acredito que as demais modificações, tais quais a ativação e desativação por botão físico e a possibilidade de disposição superior, sejam acrescentadas para dar ao consumidor final uma maior possibilidade de controle e versatilidade em disposição.
 
 ***
 
