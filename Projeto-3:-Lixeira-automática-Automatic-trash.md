@@ -1,5 +1,5 @@
 # Lixeira automática
-
+![](https://imgur.com/a/pK9OvOJ)
 
 (O que faz o projeto, quais tecnologias usa, como o usuário controla ele? Qual o comportamento esperado do produto?)
 
