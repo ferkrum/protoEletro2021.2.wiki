@@ -106,17 +106,25 @@ CÓDIGO ATUAL
 
 ![Caixa para Arduino Uno e suporte LDR](https://i.imgur.com/nk3zAA7.jpg)
 
+*LDR possui uma base giratória 360°.
+
 - Caixa para Arduino Uno
 
 ![Caixa para Arduino](https://i.imgur.com/XegqLj7.jpg)
+
+*Case para componentes variados e Arduino UNO.
 
 - Suporte ajustável para LED 
 
 ![Suporte para LED](https://i.imgur.com/oimo3nu.jpg)
 
+*Suporte para LED possui uma base articulável em até 80°.
+
 - Fonte
 
 ![Fonte](https://i.imgur.com/zjG10dH.jpg)
+
+*Fonte de 5V.
 
 FUTURAS MUDANÇAS
 
