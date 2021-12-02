@@ -156,7 +156,9 @@ s17: Entrega do projeto / Apresentação / Considerações finais.
 
 CONSIDERAÇÕES FINAIS
 
-- Obtive o resultado desejado com a conclusão do projeto, a LED e LDR funcionaram como planejado. Acredito que as demais modificações, tais quais a ativação e desativação por botão físico e a possibilidade de disposição superior, sejam acrescentadas para dar ao consumidor final uma maior possibilidade de controle e versatilidade em disposição.
+- Obtive o resultado desejado com a conclusão do projeto, a LED e LDR funcionaram como planejado e serviram de acordo com as minhas necessidades. Acredito que as demais modificações, tais quais a ativação e desativação por botão físico e a possibilidade de disposição superior, sejam uma possibilidade de acréscimo para que o consumidor final tenha um maior controle e versatilidade em disposição.
+
+Obrigado.
 
 ***
 
