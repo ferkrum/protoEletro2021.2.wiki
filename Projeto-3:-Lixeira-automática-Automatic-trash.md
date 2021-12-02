@@ -1,5 +1,5 @@
 # Lixeira automática
-![](https://imgur.com/a/xerYuOn)
+
 
 (O que faz o projeto, quais tecnologias usa, como o usuário controla ele? Qual o comportamento esperado do produto?)
 
@@ -193,7 +193,131 @@ Lixeira de pedal 7 Litros R$ 26,00.
 Total: R$ 203,55 
 
 
-S16:  
+S16: Programação:
+// C++ code
+//
+/*
+Sweep
+
+by BARRAGAN <http://barraganstudio.com>
+This example code is in the public domain.
+
+modified 8 Nov 2013 by Scott Fitzgerald
+http://www.arduino.cc/en/Tutorial/Sweep
+*/
+
+#include <Servo.h>
+int pos = 0;
+Servo servo_9;
+int inches = 0;
+int cm = 0;
+//ultrassom #01
+#define pino_trigger 4 
+#define pino_echo 2 
+//ultrassom #02
+#define pino_trigger_u2 7 
+#define pino_echo_u2 8 
+//leds
+#define led_verm 3
+#define led_ama 12
+#define led_branco 13
+
+
+void setup()
+{
+Serial.begin(9600);
+servo_9.attach(9);
+pinMode(pino_trigger, OUTPUT);
+pinMode(pino_echo, INPUT);
+
+pinMode(pino_trigger_u2, OUTPUT);
+pinMode(pino_echo_u2, INPUT);
+
+
+pinMode(led_verm, OUTPUT);
+pinMode(led_ama, OUTPUT);
+pinMode(led_branco, OUTPUT);
+
+servo_9.write(180);
+
+}
+
+void loop()
+{
+
+//servo_9.write(pos);
+
+float tempo;
+float distancia;
+
+float tempo_u2;
+float distancia_u2;
+
+// ultrassom #01
+//////// bloco de transmissão do sinal/////
+digitalWrite(pino_trigger, HIGH);
+delayMicroseconds(10);
+digitalWrite(pino_trigger,LOW);
+/////// bloco de recepção//////
+tempo = pulseIn(pino_echo, HIGH);
+distancia = (tempo*0.034029)/2;
+///////////////////////////////
+
+// ultrassom #02
+//////// bloco de transmissão do sinal/////
+digitalWrite(pino_trigger_u2, HIGH);
+delayMicroseconds(10);
+digitalWrite(pino_trigger_u2,LOW);
+/////// bloco de recepção//////
+tempo_u2 = pulseIn(pino_echo_u2, HIGH);
+distancia_u2 = (tempo_u2*0.034029)/2;
+///////////////////////////////
+
+Serial.print("distancia #01: ");
+Serial.println(distancia);
+
+Serial.print("distancia #02: ");
+Serial.println(distancia_u2);
+
+
+if (distancia < 10)
+{
+//Serial.println("entupida");
+digitalWrite(led_verm, HIGH);
+digitalWrite(led_ama, LOW);
+digitalWrite(led_branco, LOW);
+//servo_9.write(0);
+}
+else if (distancia >= 10 && distancia < 40)
+{
+//Serial.println("media");
+digitalWrite(led_verm, LOW);
+digitalWrite(led_ama, HIGH);
+digitalWrite(led_branco, LOW);
+//servo_9.write(90);
+}
+else if (distancia >= 40 && distancia < 80)
+{
+//Serial.println("vazia");
+digitalWrite(led_verm, LOW);
+digitalWrite(led_ama, LOW);
+digitalWrite(led_branco, HIGH);
+//servo_9.write(180);
+}
+
+if (distancia_u2 < 40)
+{
+servo_9.write(180);
+}
+else
+{
+servo_9.write(0);
+}
+
+}
+
+Montagem:
+  
 s17: Entrega do projeto / Apresentação.
 
 ***
