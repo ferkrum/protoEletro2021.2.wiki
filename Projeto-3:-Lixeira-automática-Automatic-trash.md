@@ -1,5 +1,5 @@
 # Lixeira automática
-![](https://imgur.com/a/JkGJ4cn)
+https://imgur.com/a/JkGJ4cn
 
 O que o projeto faz?
 1° A lixeira abre a tampa somente quando sua mão estiver próxima do sensor
