@@ -1,7 +1,5 @@
 # Lixeira automática
-https://imgur.com/a/pK9OvOJ
-
-(O que faz o projeto, quais tecnologias usa, como o usuário controla ele? Qual o comportamento esperado do produto?)
+![](https://imgur.com/a/JkGJ4cn)
 
 O que o projeto faz?
 1° A lixeira abre a tampa somente quando sua mão estiver próxima do sensor
