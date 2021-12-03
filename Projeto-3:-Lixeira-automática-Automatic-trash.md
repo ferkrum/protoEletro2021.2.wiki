@@ -170,6 +170,12 @@ if(cmMsec<15 && qte<capacidade){
 
 
 
+
+
+
+
+
+
 S15: Componentes valores:
 
 02 Sensor Ultrassônico R$ 35,00 cada;
