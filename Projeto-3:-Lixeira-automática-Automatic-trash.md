@@ -24,19 +24,18 @@
 ## Apresentação (PPT):
 * [PPT]()
 
-
-![Slide 1](https://i.imgur.com/sp6gBxdm.png)
-![Slide 2](https://i.imgur.com/J8S5AmUm.png)
-![Slide 3](https://i.imgur.com/n24bVvqm.png)
-![Slide 4](https://i.imgur.com/KNq8J98m.png)
-![Slide 5](https://i.imgur.com/1G7CpYKm.png)
-![Slide 6](https://i.imgur.com/LoTCBckm.png)
-![Slide 7](https://i.imgur.com/bpn3e5Km.png)
-![Slide 8](https://i.imgur.com/dDP1j6um.png)
-![Slide 9](https://i.imgur.com/os1fmoCm.png)
-![Slide 10](https://i.imgur.com/1AyKRNSm.png)
-![Slide 11](https://i.imgur.com/ndTQl0wm.png)
-![Slide 12](https://i.imgur.com/CTXTlklm.png)
+![Slide 1](https://i.imgur.com/sp6gBxdundefined.png)
+![Slide 2](https://i.imgur.com/J8S5AmUundefined.png)
+![Slide 3](https://i.imgur.com/n24bVvqundefined.png)
+![Slide 4](https://i.imgur.com/KNq8J98undefined.png)
+![Slide 5](https://i.imgur.com/1G7CpYKundefined.png)
+![Slide 6](https://i.imgur.com/LoTCBckundefined.png)
+![Slide 7](https://i.imgur.com/bpn3e5Kundefined.png)
+![Slide 8](https://i.imgur.com/dDP1j6uundefined.png)
+![Slide 9](https://i.imgur.com/os1fmoCundefined.png)
+![Slide 10](https://i.imgur.com/1AyKRNSundefined.png)
+![Slide 11](https://i.imgur.com/ndTQl0wundefined.png)
+![Slide 12](https://i.imgur.com/CTXTlklundefined.png)
 
 ## Vídeos:
 
