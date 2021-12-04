@@ -1,11 +1,11 @@
 # Lixeira automática
-![](https://imgur.com/WlP0HgR)
+https://imgur.com/WlP0HgR
 
 O que o projeto faz?
 1° A lixeira abre a tampa somente quando sua mão estiver próxima do sensor
 2° Será possível medir a quantidade de lixo que à no recipiente, dividido em três fazes (vazio/médio/cheio), os indicadores visíveis serão leds coloridos.
 
-Quais tecnologias usa? 
+Quais tecnologias usaremos? 
 02 Sensores ultrassônicos, 01 servo motor, 01 Arduino UNO , 03 leds e 03 resistores.     
 
 Como o usuário controla?
