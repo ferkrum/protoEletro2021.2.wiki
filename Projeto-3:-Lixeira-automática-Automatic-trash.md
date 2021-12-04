@@ -22,20 +22,19 @@
 ***
 
 ## Apresentação (PPT):
-* [PPT]()
 
-![Slide 1](https://i.imgur.com/sp6gBxdb.png)
-![Slide 2](https://i.imgur.com/J8S5AmUb.png)
-![Slide 3](https://i.imgur.com/n24bVvqb.png)
-![Slide 4](https://i.imgur.com/KNq8J98b.png)
-![Slide 5](https://i.imgur.com/1G7CpYKb.png)
-![Slide 6](https://i.imgur.com/LoTCBckb.png)
-![Slide 7](https://i.imgur.com/bpn3e5Kb.png)
-![Slide 8](https://i.imgur.com/dDP1j6ub.png)
-![Slide 9](https://i.imgur.com/os1fmoCb.png)
-![Slide 10](https://i.imgur.com/1AyKRNSb.png)
-![Slide 11](https://i.imgur.com/ndTQl0wb.png)
-![Slide 12](https://i.imgur.com/CTXTlklb.png)
+![](https://i.imgur.com/sp6gBxdl.png)
+![](https://i.imgur.com/J8S5AmUl.png)
+![](https://i.imgur.com/n24bVvql.png)
+![](https://i.imgur.com/KNq8J98l.png)
+![](https://i.imgur.com/1G7CpYKl.png)
+![](https://i.imgur.com/LoTCBckl.png)
+![](https://i.imgur.com/bpn3e5Kl.png)
+![](https://i.imgur.com/dDP1j6ul.png)
+![](https://i.imgur.com/os1fmoCl.png)
+![](https://i.imgur.com/1AyKRNSl.png)
+![](https://i.imgur.com/ndTQl0wl.png)
+![](https://i.imgur.com/CTXTlkll.png)
 
 
 ## Vídeos:
@@ -48,14 +47,17 @@
 
 
 S13: Criação desse documento.
-Imagens de referências
+
+* Imagens de referências
 
 ![Lixeira automática ](https://hackster.imgix.net/uploads/attachments/927192/photo4922607222656182443_NQlU0aM9fM.jpg?auto=compress%2Cformat&w=680&h=510&fit=max)
 
 ![Lixeira automática ](https://hackster.imgix.net/uploads/attachments/337553/dsc05194_sDcCjG6v9x.jpg?auto=compress%2Cformat&w=900&h=675&fit=min)
 
 
-S14: Componentes valores:
+S14: Componentes 
+
+* Componentes valores:
 
 02 Sensor Ultrassônico R$ 35,00 cada;
 
@@ -76,10 +78,17 @@ Lixeira de pedal 7 Litros R$ 26,00.
 Total: R$ 203,55 
 
 
-S15: Montagem:
+S15: Montagem
+
+* Tinkercad
 
 
-S16: Programação:
+![](https://i.imgur.com/7rmJ5e9l.png)
+
+S16: Programação
+
+* Arduino IDE
+
 // C++ code
 //
 /*
