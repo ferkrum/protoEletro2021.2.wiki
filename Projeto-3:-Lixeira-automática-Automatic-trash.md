@@ -5,7 +5,7 @@
 ![Imagem 3](https://i.imgur.com/EzL8myKm.jpg)
 
 * O que o projeto faz?
-1° A lixeira automática traz praticidade na abertura além de medir o volume para avisar você a hora de descartar.
+A lixeira automática traz praticidade na abertura além de medir o volume para avisar você a hora de descartar.
 
 * Quais tecnologias foram usadas? 
 02 Sensores ultrassônicos, 01 servo motor, 01 Arduino UNO , 03 leds e 03 resistores.     
@@ -39,7 +39,7 @@
 
 ## Vídeos:
 
-* [Apresentação do projeto em vídeo GrauB](https://link)
+* [Apresentação do projeto em vídeo GrauB](:sout=#transcode{vcodec=h264,vb=800,width=640,height=480,acodec=mp3,ab=128,channels=2,samplerate=44100,scodec=none} :sout-all :sout-keep)
 
 ***
 
