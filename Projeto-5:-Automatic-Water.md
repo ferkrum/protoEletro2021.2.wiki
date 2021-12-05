@@ -3,7 +3,7 @@
 
 O projeto a ser desenvolvido tem como funcionalidade, regar as plantas onde ele for colocado quando a umidade do se encontra abaixo do nível ideal.
 
-O usuário define instala  junto ao vaso da planta para que o dispositivo possa fazer a rega. Além disso, através de um sensor de umidade, se o solo não estiver recebendo a quantidade desejada de água ele realiza uma rega adicional 
+O usuário instala o dispositivo junto ao vaso da planta para que o mesmo possa fazer a rega. Além disso, através de um sensor de umidade, identifica o e o solo estiver ou não recebendo a quantidade desejada de água, para assim, realizar uma rega adicional. 
 
 Materiais Utilizados: Led, arduino uno, cabos, módulo relé, sensor de umidade, resistores e bomba de água submersível
 
@@ -18,7 +18,7 @@ Materiais Utilizados: Led, arduino uno, cabos, módulo relé, sensor de umidade,
 
 ## Apresentação (PPT):
 
-* [PPT](https://link)
+* [PPT](canva.com/design/DAExVsWgqRU/CP8iQ3605xFBOML7pRgUyw/view)
 
 ## Descrição/ tutorial:
 Fazer as conexões na protoboard e arduino
