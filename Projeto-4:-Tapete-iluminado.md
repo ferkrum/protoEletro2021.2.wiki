@@ -22,6 +22,8 @@ Os componentes seriam: uma fita de Led, um arduino, 5 botões, um módulo, uns j
 
 ## Apresentação (PPT):
 
+https://docs.google.com/presentation/d/1bdgA6YUp_r6mO7VIDNv1r9sTKFZZ1WNbcIgaozBWFtw/edit
+
 
 ## Documentos:
 
