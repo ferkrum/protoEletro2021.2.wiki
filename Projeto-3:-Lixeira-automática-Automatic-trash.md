@@ -29,7 +29,7 @@ A lixeira automática traz praticidade na abertura além de medir o volume para 
 ![](https://i.imgur.com/KNq8J98l.png)
 ![](https://i.imgur.com/1G7CpYKl.png)
 ![](https://i.imgur.com/LoTCBckl.png)
-![](https://i.imgur.com/bpn3e5Kl.png)
+![](https://i.imgur.com/Y4sQuhal.png)
 ![](https://i.imgur.com/dDP1j6ul.png)
 ![](https://i.imgur.com/os1fmoCl.png)
 ![](https://i.imgur.com/1AyKRNSl.png)
