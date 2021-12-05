@@ -39,7 +39,9 @@ A lixeira automática traz praticidade na abertura além de medir o volume para 
 
 ## Vídeos:
 
-* [Apresentação do projeto em vídeo GrauB](:sout=#transcode{vcodec=h264,vb=800,width=640,height=480,acodec=mp3,ab=128,channels=2,samplerate=44100,scodec=none} :sout-all :sout-keep)
+* [Apresentação do projeto em vídeo GrauB]
+
+(:sout=#transcode{vcodec=h264,vb=800,width=640,height=480,acodec=mp3,ab=128,channels=2,samplerate=44100,scodec=none} :sout-all :sout-keep)
 
 ***
 
