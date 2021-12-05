@@ -41,8 +41,7 @@ A lixeira automática traz praticidade na abertura além de medir o volume para 
 
 * [Apresentação do projeto em vídeo GrauB]
 
-(:sout=#transcode{vcodec=h264,vb=800,width=640,height=480,acodec=mp3,ab=128,channels=2,samplerate=44100,scodec=none} :sout-all :sout-keep)
-
+(https://youtu.be/BJtkLQxkxg4)
 ***
 
 ## Histórico de desenvolvimento: 
@@ -216,7 +215,8 @@ servo_9.write(0);
 
   
 s17: Entrega do projeto / Apresentação.
-
+Obtive o resultado desejado com a conclusão do projeto, os sensores e o servo motor funcionaram como planejado. A modificação sugerida de ter uma superfície sensível em volta da lixeira para detectar algum resíduo ao seu redor e consequentemente ela vai dar uma aviso.
+Foi pensando na triste realidade de encontramos muitas vezes lixos jogados ao redor da lixeira e não dentro que propus essa sugestão, para mudar isso a lixeira vai ser acionada a dar um aviso (pode ser uma mensagem) quando capitar (com sua superfície sensível) algo ao seu redor. 
 ***
 
 Referências: 
