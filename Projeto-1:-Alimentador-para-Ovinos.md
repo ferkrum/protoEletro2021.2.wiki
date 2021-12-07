@@ -35,9 +35,14 @@ referência de tal projeto que usa tal e tal componente, etc.
 * S14: 
 * S15: 
 * S16:  
-* S17: Entrega do projeto / Apresentação.
+* S17: Entrega do projeto / Apresentação.https:
+//github.com/ferkrum/protoEletro2021.2/blob/da28454e59da35a004730c9a844c43caa029e77c/Projetos/Slide1.jpg
 
+https://github.com/ferkrum/protoEletro2021.2/blob/da28454e59da35a004730c9a844c43caa029e77c/Projetos/Slide2.jpg
+https://github.com/ferkrum/protoEletro2021.2/blob/da28454e59da35a004730c9a844c43caa029e77c/Projetos/Slide3.jpg
 
+https://github.com/ferkrum/protoEletro2021.2/blob/da28454e59da35a004730c9a844c43caa029e77c/Projetos/Slide4.jpg
+https://github.com/ferkrum/protoEletro2021.2/blob/da28454e59da35a004730c9a844c43caa029e77c/Projetos/Slide5.jpg
 
 
 ***
