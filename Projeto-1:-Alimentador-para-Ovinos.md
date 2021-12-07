@@ -1,4 +1,4 @@
-![Alimentador](https://imgur.com/a/YDBkhLe)(Alimentador para ovinos e outros animais, placa de Arduino ,timer e servo motor, botões de acionamento manual  , programação e timer e modo manual-Alimentar de modo automático e dosado a quantidade de ração dos animais ?)
+![](https://github.com/ferkrum/protoEletro2021.2/blob/7299a73defed412e9cd6793d204b3521c9b57645/comedouro2.jpg)![Alimentador](https://imgur.com/a/YDBkhLe)(Alimentador para ovinos e outros animais, placa de Arduino ,timer e servo motor, botões de acionamento manual  , programação e timer e modo manual-Alimentar de modo automático e dosado a quantidade de ração dos animais ?)
 
 
 ***
