@@ -8,7 +8,7 @@ Os componentes seriam: uma fita de Led, um arduino, 5 botões, um módulo, uns j
 
 
 
-![a imagem de apresentação do protótipo](http://link)
+![](https://imgur.com/J0Lp87E)
 
 
 
