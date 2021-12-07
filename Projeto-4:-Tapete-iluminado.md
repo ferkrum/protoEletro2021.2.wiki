@@ -6,7 +6,7 @@ Os componentes seriam: uma fita de Led, um arduino, 5 botões, um módulo, uns j
 
 
 
-
+https://imgur.com/J0Lp87E
 
 https://imgur.com/cR4icS2
 
