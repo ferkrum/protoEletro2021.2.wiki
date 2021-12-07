@@ -27,7 +27,7 @@ https://docs.google.com/presentation/d/1bdgA6YUp_r6mO7VIDNv1r9sTKFZZ1WNbcIgaozBW
 
 ## Documentos:
 
-https://imgur.com/J0Lp87E
+
 
 ![](https://www.familiastem.com.br/projeto-tapete-com-alarme/)
 
