@@ -19,7 +19,7 @@ Os componentes seriam: uma fita de Led, um arduino, 5 botões, um módulo, uns j
 
 ## Apresentação (PPT):
 
-https://docs.google.com/presentation/d/1bdgA6YUp_r6mO7VIDNv1r9sTKFZZ1WNbcIgaozBWFtw/edit
+[Apresentação (PDF)](https://github.com/ferkrum/protoEletro2021.2/blob/main/prototipo%20liv.pdf)
 
 
 ## Documentos:
