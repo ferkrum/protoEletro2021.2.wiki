@@ -3,12 +3,9 @@
 (O projeto visa iluminar uma área para quando a pessoa for sair da cama no escuro, e o Led possa acender, facilitando a vida e um cuidado para evitar eventuais quedas). 
 Os componentes seriam: uma fita de Led, um arduino, 5 botões, um módulo, uns jumpers, um protoboard e uma alimentação de 5 V.
 
+![](https://imgur.com/J0Lp87E)
 
-
-
-https://imgur.com/J0Lp87E
-
-https://imgur.com/cR4icS2
+![](https://imgur.com/cR4icS2)
 
 
 
