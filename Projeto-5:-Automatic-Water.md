@@ -18,7 +18,7 @@ Materiais Utilizados: Led, arduino uno, cabos, módulo relé, sensor de umidade,
 
 ## Apresentação (PPT):
 
-* [PPT](canva.com/design/DAExVsWgqRU/CP8iQ3605xFBOML7pRgUyw/view)
+* [PPT](http://canva.com/design/DAExVsWgqRU/CP8iQ3605xFBOML7pRgUyw/view)
 
 ## Descrição/ tutorial:
 Fazer as conexões na protoboard e arduino
