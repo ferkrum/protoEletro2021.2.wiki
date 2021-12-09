@@ -5,8 +5,7 @@ Clicando nos grupos, abrirá a página wiki com o histórico de pesquisa de cada
 
 *_Cada aluno é responsável pela sua própria documentação e pelo funcionamento correto dos links para seus documentos e vídeos._ 
 
-
-![Um mosaico com as imagens de todos protótipos desenvolvidos no semestre. AQUI.]( "descrição")
+![mosaico](https://github.com/ferkrum/protoEletro2021.2/blob/main/imagens/cartaz-github-protoeletro2021.1.png)
 
 ## Projetos Finais
 
