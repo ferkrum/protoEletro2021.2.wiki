@@ -1,4 +1,4 @@
-# Bem vindo à página Wiki da Atividade Acadêmica "Programação e Prototipação com Eletrônicos (Ed. 2021.2)!
+# Bem vindo à página Wiki da Atividade Acadêmica "Programação e Prototipação com Eletrônicos" (Ed. 2021.2)!
 
 Essa página visa organizarmos o histórico de pesquisa de cada aluno ao longo do processo de desenvolvimento de seus projetos. 
 Clicando nos grupos, abrirá a página wiki com o histórico de pesquisa de cada um*.
