@@ -22,16 +22,17 @@ Materiais Utilizados: Led, arduino uno, cabos, módulo relé, sensor de umidade,
 
 ## Descrição/ tutorial:
 Fazer as conexões na protoboard e arduino
-![protoboard após montagem] https://imgur.com/wydpoTg
+![protoboard após montagem](https://i.imgur.com/wydpoTg.jpeg)
+
 
 Instalar o módulo relé no cabo da bomba de água
 
 !
-[relé instalado no cabo da bomba de água- tomada]https://imgur.com/undefined
+[relé instalado no cabo da bomba de água- tomada]
 Configurar o sensor de umidade (usamos na forma analógica)
 
 !
-[sensor de umidade com módulo] https://imgur.com/undefined
+[sensor de umidade com módulo]
 
 Para a Programação segue a utilizada neste protótipo:
 
