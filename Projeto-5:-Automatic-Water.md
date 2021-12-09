@@ -27,8 +27,8 @@ Fazer as conexões na protoboard e arduino
 
 Instalar o módulo relé no cabo da bomba de água
 
-!
-[relé instalado no cabo da bomba de água- tomada]
+
+![relé instalado no cabo da bomba de água- tomada](https://imgur.com/T5iMJCF)
 Configurar o sensor de umidade (usamos na forma analógica)
 
 !
